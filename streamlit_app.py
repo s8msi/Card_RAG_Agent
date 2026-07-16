@@ -22,12 +22,20 @@ if user_input:
 
     with st.chat_message("assistant"):
         with st.spinner("Thinking..."):
-            answer, new_id = run_agent(
-                user_input,
-                previous_interaction_id = st.session_state.last_interaction_id,
-                verbose = False
-            )
-        st.write(answer)
+            try:
+                answer, new_id = run_agent(
+                    user_input,
+                    previous_interaction_id = st.session_state.last_interaction_id,
+                    verbose = False
+                )
+            except Exception as e:
+                if "ratelimit" in type(e).__name__.lower() or "rate limit" in str(e).lower():
+                    st.error("You have hit the daily free limit for Gemini. Please try again tomorrow.")
+                else:
+                    st.erro(f"Something went wrong: {e}")
+                answer = None
 
-    st.session_state.messages.append({"role": "assistant", "content": answer})
-    st.session_state.last_interaction_id = new_id
+        if answer is not None:
+            st.write(answer)
+            st.session_state.messages.append({"role": "assistant", "content": answer})
+            st.session_state.last_interaction_id = new_id
