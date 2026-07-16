@@ -1,0 +1,29 @@
+{
+  "ACC1001": {
+    "customer_name": "J. Rivera",
+    "current_balance": 1284.53,
+    "credit_limit": 8000,
+    "available_credit": 6715.47,
+    "payment_due_date": "2026-07-18",
+    "minimum_payment": 45.00,
+    "recent_transactions": [
+      {"date": "2026-06-29", "merchant": "Whole Foods Market", "amount": 84.12},
+      {"date": "2026-06-27", "merchant": "Delta Air Lines", "amount": 412.00},
+      {"date": "2026-06-24", "merchant": "Netflix", "amount": 15.49},
+      {"date": "2026-06-20", "merchant": "Shell Gas Station", "amount": 52.30},
+      {"date": "2026-06-15", "merchant": "Amazon", "amount": 128.76}
+    ]
+  },
+  "ACC1002": {
+    "customer_name": "K. Chen",
+    "current_balance": 342.10,
+    "credit_limit": 15000,
+    "available_credit": 14657.90,
+    "payment_due_date": "2026-07-22",
+    "minimum_payment": 35.00,
+    "recent_transactions": [
+      {"date": "2026-06-30", "merchant": "The Ritz-Carlton", "amount": 612.00},
+      {"date": "2026-06-25", "merchant": "Uber", "amount": 22.40}
+    ]
+  }
+}

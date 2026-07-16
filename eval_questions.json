@@ -1,0 +1,5 @@
+[
+  {"question": "What's the late payment fee if I miss my due date?", "expected_keywords": ["40", "late"]},
+  {"question": "How many days do I have to dispute a charge?", "expected_keywords": ["60", "days"]},
+  {"question": "What is the balance and due date on account ACC1001?", "expected_keywords": ["1284.53", "2026-07-18"]}
+]
